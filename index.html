@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ruang Harian - tips sederhana seputar kerja, keuangan, kecantikan, hiburan, dan kehidupan sehari-hari.">
+<title>Ruang Harian — Tips & Info Sehari-hari</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f8f6f2;color:#292521;line-height:1.7}
+header{background:#fff;border-bottom:1px solid #eee;position:sticky;top:0;z-index:10}
+.nav{max-width:1050px;margin:auto;padding:16px 20px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:23px;font-weight:800;color:#6b4f3b}.logo span{color:#b9875a}
+nav a{margin-left:18px;text-decoration:none;color:#555;font-size:14px}
+.hero{max-width:1050px;margin:30px auto;padding:48px 25px;background:linear-gradient(135deg,#ead9c8,#fff);border-radius:22px}
+.hero h1{font-size:40px;line-height:1.15;margin:0 0 12px}.hero p{max-width:650px;color:#665c55}
+.container{max-width:1050px;margin:30px auto;padding:0 20px}
+.section-title{font-size:25px;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid #eee;border-radius:16px;padding:22px;box-shadow:0 5px 20px rgba(0,0,0,.04)}
+.tag{display:inline-block;background:#f0e4d8;color:#74543e;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:700}
+.card h3{font-size:19px;line-height:1.35;margin:12px 0 8px}.card p{font-size:14px;color:#666}
+.read{display:inline-block;margin-top:8px;color:#8b6041;font-weight:700;text-decoration:none;font-size:14px}
+.about{background:#fff;border-radius:18px;padding:28px;margin:35px 0;border:1px solid #eee}
+footer{background:#2d2926;color:#ddd;padding:30px 20px;margin-top:45px}.foot{max-width:1050px;margin:auto;font-size:13px}
+.article{display:none;background:#fff;border-radius:18px;padding:30px;border:1px solid #eee;margin-top:25px}.article:target{display:block}
+.article h2{line-height:1.3}.back{color:#8b6041;font-weight:700;text-decoration:none}
+@media(max-width:750px){.grid{grid-template-columns:1fr}.hero h1{font-size:31px}nav{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <div class="logo">Ruang<span>Harian</span></div>
+    <nav>
+      <a href="#home">Beranda</a><a href="#artikel">Artikel</a><a href="#tentang">Tentang</a>
+    </nav>
+  </div>
+</header>
+
+<main id="home">
+<section class="hero">
+  <h1>Temukan hal sederhana yang berguna setiap hari.</h1>
+  <p>Ruang Harian membahas tips kerja, keuangan sederhana, kecantikan, hiburan, dan berbagai hal praktis yang dekat dengan kehidupan sehari-hari.</p>
+</section>
+
+<section class="container" id="artikel">
+  <h2 class="section-title">Artikel Terbaru</h2>
+  <div class="grid">
+    <article class="card"><span class="tag">KEUANGAN</span><h3>5 Cara Mengatur Uang Saat Tanggal Tua</h3><p>Langkah sederhana supaya pengeluaran tetap terkendali sampai gajian.</p><a class="read" href="#uang">Baca artikel →</a></article>
+    <article class="card"><span class="tag">KERJA</span><h3>Tips Tetap Semangat Saat Kerja Shift</h3><p>Kebiasaan kecil yang bisa membantu menjaga energi dan fokus selama bekerja.</p><a class="read" href="#kerja">Baca artikel →</a></article>
+    <article class="card"><span class="tag">SKINCARE</span><h3>Urutan Skincare Dasar untuk Pemula</h3><p>Kenali urutan produk agar rutinitas skincare tidak terasa membingungkan.</p><a class="read" href="#skincare">Baca artikel →</a></article>
+    <article class="card"><span class="tag">HIBURAN</span><h3>Ide Hiburan Murah Saat Lagi Bosan</h3><p>Beberapa kegiatan sederhana yang bisa dilakukan tanpa mengeluarkan banyak uang.</p><a class="read" href="#hiburan">Baca artikel →</a></article>
+    <article class="card"><span class="tag">KEHIDUPAN</span><h3>Cara Membuat Rutinitas Harian Lebih Teratur</h3><p>Mulai dari kebiasaan kecil agar aktivitas sehari-hari terasa lebih ringan.</p><a class="read" href="#rutinitas">Baca artikel →</a></article>
+    <article class="card"><span class="tag">TIPS</span><h3>Checklist Sebelum Melamar Pekerjaan</h3><p>Dokumen dan hal penting yang sebaiknya disiapkan sebelum mengirim lamaran.</p><a class="read" href="#lamaran">Baca artikel →</a></article>
+  </div>
+
+  <div class="about" id="tentang">
+    <h2>Tentang Ruang Harian</h2>
+    <p>Ruang Harian dibuat sebagai tempat berbagi informasi ringan dan praktis untuk membantu pembaca menemukan ide, tips, dan pengetahuan yang bisa diterapkan dalam kehidupan sehari-hari.</p>
+  </div>
+
+  <div class="article" id="uang"><a class="back" href="#artikel">← Kembali</a><h2>5 Cara Mengatur Uang Saat Tanggal Tua</h2><p>Catat pengeluaran wajib terlebih dahulu, bedakan kebutuhan dan keinginan, tentukan batas belanja harian, manfaatkan stok yang sudah ada di rumah, dan hindari pembelian impulsif. Dengan mencatat pengeluaran kecil sekalipun, kita lebih mudah mengetahui ke mana uang pergi.</p></div>
+  <div class="article" id="kerja"><a class="back" href="#artikel">← Kembali</a><h2>Tips Tetap Semangat Saat Kerja Shift</h2><p>Siapkan kebutuhan sebelum berangkat, atur waktu istirahat sebaik mungkin, cukup minum, makan secara teratur, dan buat rutinitas setelah pulang kerja. Jika tubuh terasa sangat lelah, jangan abaikan kebutuhan untuk beristirahat.</p></div>
+  <div class="article" id="skincare"><a class="back" href="#artikel">← Kembali</a><h2>Urutan Skincare Dasar untuk Pemula</h2><p>Rutinitas sederhana biasanya cukup: pembersih, pelembap, lalu sunscreen pada pagi atau siang hari. Tidak perlu memakai banyak produk sekaligus. Tambahkan produk aktif secara bertahap dan perhatikan reaksi kulit.</p></div>
+  <div class="article" id="hiburan"><a class="back" href="#artikel">← Kembali</a><h2>Ide Hiburan Murah Saat Lagi Bosan</h2><p>Kamu bisa menonton film yang sudah ada di layanan gratis/legal, membaca artikel, merapikan kamar sambil mendengarkan musik, mencoba resep sederhana, atau berjalan santai di sekitar rumah.</p></div>
+  <div class="article" id="rutinitas"><a class="back" href="#artikel">← Kembali</a><h2>Cara Membuat Rutinitas Harian Lebih Teratur</h2><p>Pilih tiga hal utama yang wajib selesai setiap hari. Setelah itu, tentukan waktu untuk pekerjaan, makan, istirahat, dan aktivitas pribadi. Rutinitas yang sederhana biasanya lebih mudah dipertahankan daripada jadwal yang terlalu penuh.</p></div>
+  <div class="article" id="lamaran"><a class="back" href="#artikel">← Kembali</a><h2>Checklist Sebelum Melamar Pekerjaan</h2><p>Pastikan CV sudah diperbarui, dokumen identitas dan dokumen pendukung tersedia, nomor telepon aktif, alamat email benar, serta nama file lamaran terlihat profesional. Baca kembali persyaratan lowongan sebelum mengirim.</p></div>
+</section>
+</main>
+
+<footer><div class="foot">© 2026 Ruang Harian · Informasi ringan untuk kehidupan sehari-hari.</div></footer>
+</body>
+</html>
